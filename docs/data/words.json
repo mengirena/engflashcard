@@ -21,11 +21,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-07-27",
-        "interval": 11.643587999999998,
+        "due": "2026-12-19",
+        "interval": 17.465381999999998,
         "ease": 1.5,
-        "reps": 8,
-        "retired": true
+        "reps": 9,
+        "retired": false
       },
       "srsBack": {
         "due": "2026-06-08",
@@ -198,10 +198,11 @@
         "via": "extension"
       },
       "srs": {
-        "due": "2026-10-05",
-        "interval": 7.485696000000003,
+        "due": "2026-12-15",
+        "interval": 13.099968000000008,
         "ease": 1.7500000000000004,
-        "reps": 7
+        "reps": 8,
+        "retired": false
       },
       "srsBack": {
         "due": "2026-06-08",
@@ -802,11 +803,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-06-17",
-        "interval": 2.9859839999999997,
+        "due": "2026-12-02",
+        "interval": 0,
         "ease": 1.3,
-        "reps": 7,
-        "retired": true
+        "reps": 0,
+        "retired": false
       },
       "srsBack": {
         "due": "2026-06-08",
@@ -1250,10 +1251,10 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-10-13",
-        "interval": 1,
-        "ease": 1.7000000000000004,
-        "reps": 1
+        "due": "2026-11-24",
+        "interval": 0,
+        "ease": 1.5000000000000004,
+        "reps": 0
       },
       "srsBack": {
         "due": "2026-06-09",
@@ -1321,10 +1322,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-10-01",
-        "interval": 2.0736,
-        "ease": 1.7500000000000004,
-        "reps": 5
+        "due": "2026-12-04",
+        "interval": 2.48832,
+        "ease": 1.6000000000000005,
+        "reps": 6,
+        "retired": false
       },
       "srsBack": {
         "due": "2026-06-09",
@@ -1637,10 +1639,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-09-04",
-        "interval": 2.0736,
-        "ease": 1.7500000000000004,
-        "reps": 5
+        "due": "2026-12-02",
+        "interval": 0,
+        "ease": 1.5500000000000005,
+        "reps": 0,
+        "retired": false
       },
       "usage": "Unusual in a fun, likable way — quirky charm, a quirky sense of humor, a quirky little shop. About a person it's usually a compliment. Neutral to casual; don't use it for things that are seriously wrong or broken.",
       "collection": "English"
@@ -1775,10 +1778,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-06-20",
-        "interval": 7.439040000000003,
-        "ease": 1.7500000000000004,
-        "reps": 7
+        "due": "2026-12-11",
+        "interval": 8.926848000000003,
+        "ease": 1.6000000000000005,
+        "reps": 8,
+        "retired": false
       },
       "srsBack": {
         "due": "2026-06-09",
@@ -10229,6 +10233,135 @@
         "retired": false
       },
       "collection": "English"
+    },
+    {
+      "id": "embezzle",
+      "collection": "English",
+      "word": "embezzle",
+      "pronunciation": "/ɪmˈbez.əl/",
+      "partOfSpeech": "verb",
+      "definition": "To steal money that was entrusted to you — typically an employee or accountant taking company or client money they were responsible for. The noun is \"embezzlement.\"",
+      "translation": "挪用公款；侵占",
+      "example": "The accountant embezzled $200,000 from the company over five years before anyone noticed.",
+      "usage": "Not just any stealing: embezzling means abusing a position of trust — the money was legally in your care, and you took it illegally. A robber steals from strangers; an insider embezzles. Common in news about company and government fraud.",
+      "synonyms": [],
+      "added": "2026-11-18",
+      "source": {
+        "label": "Chat with Iggy — EngFlashcard side chat, vocabulary question, 2026-11-18",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-11-27",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      }
+    },
+    {
+      "id": "parklet",
+      "collection": "English",
+      "word": "parklet",
+      "pronunciation": "/ˈpɑːrk.lət/",
+      "partOfSpeech": "noun",
+      "definition": "A small platform built over one or two street parking spaces in front of a café or restaurant, extending the sidewalk for outdoor seating. Built from \"park\" + \"-let\" (a small one) — literally a tiny park.",
+      "translation": "（餐廳佔用路邊停車格搭的）戶外座位平台",
+      "example": "Can I park my scooter right next to the parklet?",
+      "usage": "Very San Francisco word — you will see it on SFMTA signs and in local news. Not the same as a patio (a patio is on private property, behind or beside the building); a parklet sits in the street, in what used to be parking spaces.",
+      "synonyms": [],
+      "added": "2026-11-17",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-17",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-11-27",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      }
+    },
+    {
+      "id": "up-in-the-air",
+      "collection": "English",
+      "word": "up in the air",
+      "pronunciation": "",
+      "partOfSpeech": "phrase",
+      "definition": "Not yet decided or settled; still uncertain — used when a plan or decision is hanging and could go either way.",
+      "translation": "還沒定案；懸而未決",
+      "example": "The plan is still up in the air.",
+      "usage": "Close cousin \"on the fence\" = a person can't choose between two options. \"Up in the air\" is about the thing itself not being settled yet. Her own sentence: \"Still up in the air.\"",
+      "synonyms": [
+        "on the fence"
+      ],
+      "added": "2026-11-19",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-19",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-11-27",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      }
+    },
+    {
+      "id": "get-on-the-same-page",
+      "collection": "English",
+      "word": "get on the same page",
+      "pronunciation": "",
+      "partOfSpeech": "phrase",
+      "definition": "To reach the same understanding as someone — agree on how things work or what to do. 磨合 in the sense of getting aligned with a new working partner.",
+      "translation": "達成共識；想法一致（磨合）",
+      "example": "Working on Malibu 2 has shaped my risk tolerance, so we might need a little time to get on the same page.",
+      "usage": "\"Get on the same page\" is the most natural work version; \"work through the rough edges\" and \"we're still getting used to working together\" are softer alternatives for the same idea. Pronunciation note: risk tolerance — stress on TOL-er-ance.",
+      "synonyms": [],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Voice call with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-11-27",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      }
+    },
+    {
+      "id": "overarching",
+      "collection": "English",
+      "word": "overarching",
+      "pronunciation": "",
+      "partOfSpeech": "adjective",
+      "definition": "Covering or including everything; the most important thing that all the smaller things sit under — like an arch over the whole structure.",
+      "translation": "整體的；主導一切的",
+      "example": "The overarching goal of the build is to ship on time.",
+      "usage": "Common partners: overarching goal / theme / strategy / concern. Close cousin \"overall\" = in general, taken as a whole; \"overarching\" adds the sense of one big thing covering and controlling the rest.",
+      "synonyms": [
+        "overall"
+      ],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-11-27",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      }
     }
   ]
 }
