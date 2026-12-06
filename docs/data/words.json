@@ -93,10 +93,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-08-20",
-        "interval": 39.03556800000001,
-        "ease": 2.35,
-        "reps": 6
+        "due": "2027-01-20",
+        "interval": 46.84268160000001,
+        "ease": 2.2,
+        "reps": 7,
+        "retired": false
       },
       "srsBack": {
         "due": "2026-06-11",
@@ -10362,6 +10363,131 @@
         "reps": 0,
         "retired": false
       }
+    },
+    {
+      "id": "knockoff",
+      "word": "knockoff",
+      "pronunciation": "",
+      "partOfSpeech": "noun",
+      "definition": "A cheap copy or imitation of a real product.",
+      "translation": "山寨貨；仿冒品",
+      "example": "We could buy some cheap knockoff from China.",
+      "synonyms": [],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-05",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "complacent",
+      "word": "complacent",
+      "pronunciation": "",
+      "partOfSpeech": "adjective",
+      "definition": "Too comfortable and satisfied, so you stop being careful.",
+      "translation": "自滿的；掉以輕心的",
+      "example": "They've been complacent for months now, honestly.",
+      "synonyms": [],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-05",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "fidget-spinner",
+      "word": "fidget spinner",
+      "pronunciation": "",
+      "partOfSpeech": "noun",
+      "definition": "A small toy you hold between your fingers and spin, to keep your hands busy.",
+      "translation": "指尖陀螺",
+      "example": "It's got a little fidget spinner, you know.",
+      "synonyms": [],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-05",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "down-the-line",
+      "word": "down the line",
+      "pronunciation": "",
+      "partOfSpeech": "phrase",
+      "definition": "Later, at some point in the future.",
+      "translation": "之後；將來某個時候",
+      "example": "It always ends up breaking something down the line.",
+      "synonyms": [],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-05",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "come-across-as",
+      "word": "come across (as)",
+      "pronunciation": "",
+      "partOfSpeech": "phrase",
+      "definition": "To be perceived a certain way; the impression something gives. (\"It came across\" = people could tell.)",
+      "translation": "給人的感覺是…；顯得…",
+      "example": "I got annoyed at the PMs in a meeting today. I think it came across as well.",
+      "synonyms": [],
+      "added": "2026-11-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-11-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-05",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Different from \"come across something\" = find by chance (\"I came across an old photo\").",
+      "collection": "English"
     }
   ]
 }
