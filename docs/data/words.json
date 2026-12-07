@@ -93,11 +93,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2027-01-20",
-        "interval": 46.84268160000001,
-        "ease": 2.2,
-        "reps": 7,
-        "retired": false
+        "due": "2027-04-10",
+        "interval": 123.66467942400003,
+        "ease": 2.05,
+        "reps": 9,
+        "retired": true
       },
       "srsBack": {
         "due": "2026-06-11",
