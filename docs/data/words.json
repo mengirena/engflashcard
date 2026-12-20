@@ -10488,6 +10488,181 @@
       },
       "usage": "Different from \"come across something\" = find by chance (\"I came across an old photo\").",
       "collection": "English"
+    },
+    {
+      "id": "capsicum",
+      "word": "capsicum",
+      "pronunciation": "/ˈkæpsɪkəm/",
+      "partOfSpeech": "noun",
+      "definition": "A bell pepper — the Australian (and NZ/British) word for what Americans call a bell pepper. Sweet, not spicy; chilli peppers are called \"chilli\" in Australia.",
+      "translation": "甜椒（澳洲說法；美式英語 bell pepper）",
+      "example": "The salad has red capsicum in it.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-13",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Aussie way — menus and supermarkets in Australia say capsicum, not bell pepper.",
+      "collection": "English"
+    },
+    {
+      "id": "reminisce",
+      "word": "reminisce",
+      "pronunciation": "/ˌremɪˈnɪs/",
+      "partOfSpeech": "verb",
+      "definition": "To remember and talk or think about past experiences, usually fondly.",
+      "translation": "回憶；緬懷；追憶往事",
+      "example": "We sat there reminiscing about our Japan trip.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-17",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Reminisce about something. Warm/nostalgic, not just \"remember.\"",
+      "collection": "English"
+    },
+    {
+      "id": "rigorous",
+      "word": "rigorous",
+      "pronunciation": "/ˈrɪɡərəs/",
+      "partOfSpeech": "adjective",
+      "definition": "Very strict and thorough, following rules carefully, no shortcuts.",
+      "translation": "嚴謹的；嚴格的",
+      "example": "We did a rigorous check before booking.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-19",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Rigorous testing/analysis/process.",
+      "collection": "English"
+    },
+    {
+      "id": "anecdote",
+      "word": "anecdote",
+      "pronunciation": "/ˈænɪkdəʊt/",
+      "partOfSpeech": "noun",
+      "definition": "A short story about a real event, usually personal, told to make a point or entertain. Plural: anecdotes.",
+      "translation": "軼事；趣聞；小故事",
+      "example": "She shared anecdotes from her Japan trip.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-19",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Anecdotes about/from something.",
+      "collection": "English"
+    },
+    {
+      "id": "perpetuity",
+      "word": "perpetuity",
+      "pronunciation": "/ˌpɜːpəˈtjuːəti/",
+      "partOfSpeech": "noun",
+      "definition": "Forever; for all time, without end. Phrase: \"in perpetuity.\"",
+      "translation": "永遠；永久",
+      "example": "The land is protected in perpetuity.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-17",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Almost always \"in perpetuity.\"",
+      "collection": "English"
+    },
+    {
+      "id": "ginkgo-biloba",
+      "word": "ginkgo biloba",
+      "pronunciation": "/ˈɡɪŋkəʊ bɪˈləʊbə/",
+      "partOfSpeech": "noun",
+      "definition": "A tree with fan-shaped leaves; its nut is used in food and medicine.",
+      "translation": "銀杏；白果樹（樹）；白果（果實）",
+      "example": "The ginkgo biloba leaves turn yellow in autumn.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "boysenberry",
+      "word": "boysenberry",
+      "pronunciation": "/ˈbɔɪznberi/",
+      "partOfSpeech": "noun",
+      "definition": "A large dark purple berry, a cross of raspberry, blackberry, and loganberry; tart-sweet, common in NZ ice cream/jam.",
+      "translation": "波森莓；雜交莓（覆盆子與黑莓的雜交）",
+      "example": "Boysenberry ice cream is popular in New Zealand.",
+      "synonyms": [],
+      "added": "2026-12-20",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-20",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
     }
   ]
 }
