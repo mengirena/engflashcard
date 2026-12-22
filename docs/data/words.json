@@ -10663,6 +10663,131 @@
       },
       "usage": "",
       "collection": "English"
+    },
+    {
+      "id": "manifesting",
+      "word": "manifesting",
+      "pronunciation": "/ˈmænɪfestɪŋ/",
+      "partOfSpeech": "verb",
+      "definition": "In journaling/wellness use, imagining and writing down what you want as if it will come true, to focus your intention on it. General verb manifest = show clearly / appear.",
+      "translation": "顯化；把願望寫下來、想像它成真",
+      "example": "I'm manifesting a calm trip and clear views.",
+      "synonyms": [],
+      "added": "2026-12-22",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-20",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-22",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Wellness/journal register, not formal work English. Manifesting + noun / that-clause.",
+      "collection": "English"
+    },
+    {
+      "id": "dye-based",
+      "word": "dye-based",
+      "pronunciation": "/daɪ beɪst/",
+      "partOfSpeech": "adjective",
+      "definition": "Made with dye — colour dissolved in liquid, like tea; bright and transparent, reactivates and bleeds when wet again, fades faster in sun. Opposite: pigment-based (tiny solid colour particles, more waterproof once dry).",
+      "translation": "染料型（顏色溶於液體）；對比 pigment-based 顏料型",
+      "example": "These brush pens are dye-based, so they blend like watercolour but bleed if you paint over them.",
+      "synonyms": [],
+      "added": "2026-12-22",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-21",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-22",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Dye-based ink/pen/marker. Art-supply register.",
+      "collection": "English"
+    },
+    {
+      "id": "wholemeal",
+      "word": "wholemeal",
+      "pronunciation": "/ˈhəʊlmiːl/",
+      "partOfSpeech": "adjective/noun",
+      "definition": "Flour or bread made from the whole wheat grain, ground fine — smooth brown loaf, no visible bits. UK/NZ/AU term; US says whole wheat. Contrast whole grain: contains whole grains/seeds, often visible and coarser, not necessarily 100% whole.",
+      "translation": "全麥（粉／麵包）；對比 whole grain 全穀物",
+      "example": "In New Zealand, wholemeal bread is the smooth brown loaf — whole grain is the one with visible seeds.",
+      "synonyms": [],
+      "added": "2026-12-22",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-21",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-22",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Wholemeal bread/flour/loaf. Grocery/bakery register in NZ/AU/UK.",
+      "collection": "English"
+    },
+    {
+      "id": "quaint",
+      "word": "quaint",
+      "pronunciation": "/kweɪnt/",
+      "partOfSpeech": "adjective",
+      "definition": "Charming in an old-fashioned way.",
+      "translation": "古雅的；別緻可愛的",
+      "example": "a quaint little stationery shop",
+      "synonyms": [],
+      "added": "2026-12-22",
+      "source": {
+        "label": "Chat with Iggy — Food Intake Log side chat, 2026-12-21",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-22",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Perfect for stores and shops; slightly storybook feeling, always positive. Spelling: Q-U-A-I-N-T.",
+      "collection": "English"
+    },
+    {
+      "id": "berth",
+      "word": "berth",
+      "pronunciation": "/bɜːrθ/",
+      "partOfSpeech": "noun",
+      "definition": "(1) A place where a ship docks / is moored in a harbour; (2) a bed or sleeping place on a ship or train.",
+      "translation": "船席；泊位；船上／火車上的臥鋪",
+      "example": "The boat returned to its berth after the Milford Sound cruise.",
+      "synonyms": [],
+      "added": "2026-12-22",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-22",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-22",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "A ship berths at a berth. 'Give someone a wide berth' = keep your distance from them.",
+      "collection": "English"
     }
   ]
 }
