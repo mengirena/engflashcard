@@ -10827,6 +10827,36 @@
       },
       "usage": "A ship berths at a berth. 'Give someone a wide berth' = keep your distance from them.",
       "collection": "English"
+    },
+    {
+      "id": "wreaths",
+      "collection": "English",
+      "word": "wreaths",
+      "pronunciation": "/reðz/",
+      "partOfSpeech": "noun",
+      "definition": "Circular arrangements of flowers, leaves, or branches, typically used as decorations or placed on graves as tributes to the deceased.",
+      "translation": "花圈；花冠；花輪（通常由花、葉子或枝條編織成圓形，用作裝飾或敬禮之用）",
+      "example": "The funeral home displayed beautiful wreaths sent by family and friends.",
+      "usage": "Common in formal or ceremonial contexts—especially funerals, memorials, and holiday decorations (Christmas wreaths on doors). Can be paired with verbs like 'lay,' 'place,' 'send,' 'hang,' 'display.' Neutral to formal register. Not typically used in casual everyday conversation.",
+      "synonyms": [
+        "garlands",
+        "circlets",
+        "coronets",
+        "chaplets"
+      ],
+      "added": "2026-12-25",
+      "source": {
+        "label": "",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-25",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      }
     }
   ]
 }
