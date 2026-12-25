@@ -3930,10 +3930,11 @@
         "via": "manual"
       },
       "srs": {
-        "due": "2026-06-27",
+        "due": "2026-12-25",
         "interval": 0,
-        "ease": 2.5,
-        "reps": 0
+        "ease": 2.3,
+        "reps": 0,
+        "retired": false
       },
       "collection": "English"
     },
@@ -6026,10 +6027,11 @@
       ],
       "id": "thimble",
       "srs": {
-        "due": "2026-09-10",
+        "due": "2026-12-25",
         "interval": 0,
-        "ease": 2.5,
-        "reps": 0
+        "ease": 2.3,
+        "reps": 0,
+        "retired": false
       },
       "added": "2026-09-10",
       "source": {
@@ -6294,7 +6296,14 @@
         "url": "",
         "via": "ios"
       },
-      "collection": "English"
+      "collection": "English",
+      "srsBack": {
+        "due": "2026-12-25",
+        "interval": 0,
+        "ease": 2.3,
+        "reps": 0,
+        "retired": false
+      }
     },
     {
       "word": "endeavor",
@@ -10577,7 +10586,14 @@
         "retired": false
       },
       "usage": "Rigorous testing/analysis/process.",
-      "collection": "English"
+      "collection": "English",
+      "srsBack": {
+        "due": "2026-12-25",
+        "interval": 0,
+        "ease": 2.3,
+        "reps": 0,
+        "retired": false
+      }
     },
     {
       "id": "anecdote",
@@ -10702,7 +10718,14 @@
         "retired": false
       },
       "usage": "Wellness/journal register, not formal work English. Manifesting + noun / that-clause.",
-      "collection": "English"
+      "collection": "English",
+      "srsBack": {
+        "due": "2026-12-25",
+        "interval": 0,
+        "ease": 2.3,
+        "reps": 0,
+        "retired": false
+      }
     },
     {
       "id": "dye-based",
