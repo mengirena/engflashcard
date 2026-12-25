@@ -9567,6 +9567,13 @@
         "ease": 2.5,
         "reps": 0,
         "retired": false
+      },
+      "srsBack": {
+        "due": "2026-12-27",
+        "interval": 2,
+        "ease": 2.65,
+        "reps": 1,
+        "retired": false
       }
     },
     {
