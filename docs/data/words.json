@@ -10857,6 +10857,456 @@
         "reps": 0,
         "retired": false
       }
+    },
+    {
+      "id": "gamberi",
+      "word": "gamberi",
+      "pronunciation": "/ˈɡɑːm.be.ri/",
+      "partOfSpeech": "noun",
+      "definition": "Prawns / shrimp in Italian — plural of gambero. On menus: Spaghetti Gamberi = prawn spaghetti.",
+      "translation": "蝦（義大利文菜單用語，複數）",
+      "example": "Spaghetti gamberi is the prawn pasta — leaner than the carbonara.",
+      "synonyms": [],
+      "added": "2026-12-22",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-22",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Italian-menu register, not everyday English. Menu neighbours: funghi = mushrooms, ragu = slow-cooked meat sauce, pangrattato = toasted breadcrumbs. Recognise on menus.",
+      "collection": "English"
+    },
+    {
+      "id": "apres-ski",
+      "word": "après-ski",
+      "pronunciation": "/ˌæp.reɪ ˈskiː/",
+      "partOfSpeech": "noun/adjective",
+      "definition": "Socialising / eating / drinking after skiing; on menus, 'après wedges' = potato wedges as an after-ski snack. Après = after (French).",
+      "translation": "滑雪後（社交／小吃）",
+      "example": "Après wedges with sour cream and sweet chilli at Cardrona.",
+      "synonyms": [],
+      "added": "2026-12-23",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-23",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Ski-town register. Wedges = thick potato wedges, NZ pub classic with sour cream + sweet chilli. Recognise on menus.",
+      "collection": "English"
+    },
+    {
+      "id": "talk-someone-out-of-something",
+      "word": "talk someone out of something / dissuade",
+      "pronunciation": "/tɔːk aʊt ɒv/ /dɪˈsweɪd/",
+      "partOfSpeech": "phrase + verb",
+      "definition": "打消念頭 — talk someone out of it (everyday, persuade them not to do it); dissuade someone from doing something (formal); give up the idea (自己打消).",
+      "translation": "打消念頭；勸退",
+      "example": "I talked him out of buying it. / She gave up the idea.",
+      "synonyms": [],
+      "added": "2026-12-23",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-23",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Talk out of = casual spoken; dissuade from = formal/written. Opposite: talk someone into something = 說服某人做某事.",
+      "collection": "English"
+    },
+    {
+      "id": "homogenized",
+      "word": "homogenized",
+      "pronunciation": "/həˈmɒdʒ.ə.naɪzd/",
+      "partOfSpeech": "adjective",
+      "definition": "Made uniform / the same throughout. Milk: fat mixed in so cream doesn't separate. Figurative: made blandly identical, losing variety.",
+      "translation": "均質化的；同質化的",
+      "example": "Homogenized milk. / A homogenized high street, same shops everywhere.",
+      "synonyms": [],
+      "added": "2026-12-23",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-23",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Homo- = same (Greek). Homogeneous = all the same kind; homogenized = processed to become uniform.",
+      "collection": "English"
+    },
+    {
+      "id": "status-anxiety",
+      "word": "status anxiety",
+      "pronunciation": "/ˈsteɪ.təs æŋˈzaɪ.ə.ti/",
+      "partOfSpeech": "noun phrase",
+      "definition": "Worry about how other people see your social position — fear of looking unsuccessful, unimportant, or lower-status than others. Alain de Botton's 2004 book title.",
+      "translation": "地位焦慮；怕被別人看不起／覺得自己不夠成功",
+      "example": "Status anxiety makes people buy things to impress others.",
+      "synonyms": [],
+      "added": "2026-12-24",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-24",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Book/psychology register. Status = 社會地位；anxiety = 焦慮.",
+      "collection": "English"
+    },
+    {
+      "id": "rama",
+      "word": "rama / chocolate en rama",
+      "pronunciation": "/ˈrɑː.mə/",
+      "partOfSpeech": "noun",
+      "definition": "Rama = branch in Spanish. Chocolate en rama = chocolate spread thin on marble and folded/wrinkled into bark-like sticks, famous in Bariloche, Argentina.",
+      "translation": "樹枝狀巧克力（西班牙文 rama = 樹枝）",
+      "example": "The shop sells milk, dark, white and gold chocolate rama.",
+      "synonyms": [],
+      "added": "2026-12-24",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-24",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Food-shop/menu register, recognise-only.",
+      "collection": "English"
+    },
+    {
+      "id": "amyotrophic-lateral-sclerosis",
+      "word": "amyotrophic lateral sclerosis (ALS)",
+      "pronunciation": "/əˌmaɪ.əˈtrɒf.ɪk ˈlæt.ər.əl sklɪˈrəʊ.sɪs/",
+      "partOfSpeech": "noun",
+      "definition": "A progressive disease that destroys motor neurons; muscles weaken and waste away, eventually affecting movement, speech, swallowing and breathing. Also called Lou Gehrig's disease (US) / motor neuron disease (UK/NZ).",
+      "translation": "肌萎縮性脊髓側索硬化症（漸凍症）",
+      "example": "The TLDR headline mentioned a Neuralink ALS treatment.",
+      "synonyms": [],
+      "added": "2026-12-26",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-26",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Medical/news register; usually just 'ALS' in headlines.",
+      "collection": "English"
+    },
+    {
+      "id": "telepathic",
+      "word": "telepathic",
+      "pronunciation": "/ˌtel.ɪˈpæθ.ɪk/",
+      "partOfSpeech": "adjective",
+      "definition": "Able to communicate thoughts directly mind-to-mind, without speaking or writing. Noun: telepathy.",
+      "translation": "心電感應的；能讀心的",
+      "example": "The implant lets him type at telepathic speed, just by thinking.",
+      "synonyms": [],
+      "added": "2026-12-26",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-26",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Sci-fi / tech-headline register; also joking everyday use: 'Are you telepathic? I was just thinking that.'",
+      "collection": "English"
+    },
+    {
+      "id": "shuddering-to-a-halt",
+      "word": "shuddering to a halt",
+      "pronunciation": "/ˈʃʌd.ər.ɪŋ tuː ə hɔːlt/",
+      "partOfSpeech": "phrase",
+      "definition": "Stopping slowly with shaking/jerking movements, like a machine or vehicle breaking down.",
+      "translation": "顫抖著停下來；抖動著逐漸停止",
+      "example": "The old bus shuddered to a halt.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Shudder = shake suddenly; halt = stop. Figurative: an economy/project shuddering to a halt.",
+      "collection": "English"
+    },
+    {
+      "id": "perplexing",
+      "word": "perplexing",
+      "pronunciation": "/pərˈplek.sɪŋ/",
+      "partOfSpeech": "adjective",
+      "definition": "Confusing, hard to understand.",
+      "translation": "令人困惑的；費解的",
+      "example": "It's a perplexing problem.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Perplexed = person feels confused; perplexing = thing causes confusion.",
+      "collection": "English"
+    },
+    {
+      "id": "impending",
+      "word": "impending",
+      "pronunciation": "/ɪmˈpen.dɪŋ/",
+      "partOfSpeech": "adjective",
+      "definition": "About to happen soon, usually something bad.",
+      "translation": "即將發生的（常指壞事）；迫在眉睫的",
+      "example": "Impending doom. / An impending deadline.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "News/formal register.",
+      "collection": "English"
+    },
+    {
+      "id": "obsolescence",
+      "word": "obsolescence",
+      "pronunciation": "/ˌɒb.səˈles.əns/",
+      "partOfSpeech": "noun",
+      "definition": "Becoming old/outdated and no longer used. Planned obsolescence = designed to become useless so you buy new.",
+      "translation": "淘汰；過時",
+      "example": "Planned obsolescence in phones.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Obsolete (adj) = 過時的.",
+      "collection": "English"
+    },
+    {
+      "id": "malleable",
+      "word": "malleable",
+      "pronunciation": "/ˈmæl.i.ə.bəl/",
+      "partOfSpeech": "adjective",
+      "definition": "Easily shaped/bent without breaking (metal); figurative: easily influenced/changed (person, mind).",
+      "translation": "可塑的；易延展的；容易被影響的",
+      "example": "Gold is malleable. / A malleable young mind.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "From Latin malleus = hammer.",
+      "collection": "English"
+    },
+    {
+      "id": "cornucopia",
+      "word": "cornucopia",
+      "pronunciation": "/ˌkɔː.njəˈkəʊ.pi.ə/",
+      "partOfSpeech": "noun",
+      "definition": "A horn overflowing with fruit/flowers, symbol of abundance; a large varied supply.",
+      "translation": "豐饒角；豐富多樣的供應",
+      "example": "A cornucopia of stationery.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "A cornucopia of + things = a rich, varied supply.",
+      "collection": "English"
+    },
+    {
+      "id": "commoditization",
+      "word": "commoditization",
+      "pronunciation": "/kəˌmɒd.ɪ.taɪˈzeɪ.ʃən/",
+      "partOfSpeech": "noun",
+      "definition": "Turning something into a commodity — interchangeable, competing mainly on price, losing uniqueness.",
+      "translation": "商品化；同質化競爭",
+      "example": "Commoditization of AI models.",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Commodity = 商品／大宗物資.",
+      "collection": "English"
+    },
+    {
+      "id": "obliged",
+      "word": "obliged",
+      "pronunciation": "/əˈblaɪdʒd/",
+      "partOfSpeech": "adjective",
+      "definition": "Required to do something; also grateful ('much obliged').",
+      "translation": "有義務的；感激的",
+      "example": "I'm obliged to help. / 'Much obliged!' = thank you (old-fashioned/formal).",
+      "synonyms": [],
+      "added": "2026-12-27",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-27",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Obligation = 義務.",
+      "collection": "English"
+    },
+    {
+      "id": "fed-up-with-it",
+      "word": "fed up with it",
+      "pronunciation": "/fɛd ʌp/",
+      "partOfSpeech": "phrase",
+      "definition": "Tired of something annoying; had enough, don't want more.",
+      "translation": "受夠了、厭煩了",
+      "example": "I'm fed up with waiting. / I'm fed up with it!",
+      "synonyms": [],
+      "added": "2026-12-28",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-28",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Informal, frustrated tone. Similar: sick of, had enough.",
+      "collection": "English"
+    },
+    {
+      "id": "lanolin",
+      "word": "lanolin",
+      "pronunciation": "/ˈlænəlɪn/",
+      "partOfSpeech": "noun",
+      "definition": "Natural oil from sheep wool, used in skincare to moisturize and protect skin.",
+      "translation": "羊毛脂",
+      "example": "Lanolin cream for dry hands.",
+      "synonyms": [],
+      "added": "2026-12-28",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-28",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-28",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "NZ/Australia sheep-country skincare ingredient; Wild Ferns is an NZ brand.",
+      "collection": "English"
     }
   ]
 }
