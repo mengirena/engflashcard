@@ -11307,6 +11307,656 @@
       },
       "usage": "NZ/Australia sheep-country skincare ingredient; Wild Ferns is an NZ brand.",
       "collection": "English"
+    },
+    {
+      "id": "channel-someone",
+      "word": "channel (someone)",
+      "pronunciation": "",
+      "partOfSpeech": "verb",
+      "definition": "to act as someone's voice — represent them and convey what they would say or want.",
+      "translation": "代為傳達；當代言人",
+      "example": "\"I want me and Mickey to channel him.\" = speak for MZ, translate his thinking for the team.",
+      "synonyms": [],
+      "added": "2026-11-19",
+      "source": {
+        "label": "Charlotte call transcript, 2026-11-19; Irena asked about it 2026-11-20.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "take-one-look-at",
+      "word": "take one look at",
+      "pronunciation": "",
+      "partOfSpeech": "phrase",
+      "definition": "to look once and immediately judge or know.",
+      "translation": "看一眼就知道",
+      "example": "I took one look at it and was like, there's no way we can show this.",
+      "synonyms": [],
+      "added": "2026-11-19",
+      "source": {
+        "label": "Charlotte call transcript, 2026-11-19; Irena asked about it 2026-11-20.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "stationery-vs-stationary",
+      "word": "stationery vs stationary",
+      "pronunciation": "",
+      "partOfSpeech": "word pair",
+      "definition": "stationery (noun): paper goods — pens, stickers, notebooks. stationary (adjective): not moving.",
+      "translation": "stationery 文具；stationary 靜止的",
+      "example": "I want to sell stationery. / The car was stationary.",
+      "synonyms": [],
+      "added": "2026-11-15",
+      "source": {
+        "label": "her shop journal, 2026-11-15; she wrote \"stationary\" throughout.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "",
+      "collection": "English"
+    },
+    {
+      "id": "claim-a-loss-on-a-tax-return",
+      "word": "claim a loss on a tax return",
+      "pronunciation": "",
+      "partOfSpeech": "phrase",
+      "definition": "to report a business loss on your taxes so it reduces what you owe.",
+      "translation": "在報稅時申報虧損",
+      "example": "\"I wanted to create a side business that I can claim a loss on in my tax return.\" → better: \"...so I could claim a loss on my tax return.\"",
+      "synonyms": [],
+      "added": "2026-11-15",
+      "source": {
+        "label": "her shop journal, 2026-11-15.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "claim + a + noun + on + tax return.",
+      "collection": "English"
+    },
+    {
+      "id": "spend-time-doing-something",
+      "word": "spend time doing something",
+      "pronunciation": "",
+      "partOfSpeech": "pattern",
+      "definition": "Pattern: spend + time/money + -ing (never \"spend time to do\").",
+      "translation": "花時間做某事",
+      "example": "\"I've spent only a very limited amount of time writing in or trying a bullet journal myself.\"",
+      "synonyms": [],
+      "added": "2026-11-15",
+      "source": {
+        "label": "her shop journal, 2026-11-15.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "spend + time/money + -ing (never \"spend time to do\").",
+      "collection": "English"
+    },
+    {
+      "id": "tangy",
+      "word": "tangy",
+      "pronunciation": "",
+      "partOfSpeech": "adjective",
+      "definition": "having a sharp, pleasantly sour taste — a little zing, like lemon, vinegar, or yogurt.",
+      "translation": "酸香的；帶酸味的",
+      "example": "\"Greek yogurt is tangier than European style yogurt.\"",
+      "synonyms": [],
+      "added": "2026-11-24",
+      "source": {
+        "label": "main chat yogurt question, 2026-11-24.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "sour can be plain or negative (spoiled milk is sour); tangy is the pleasant kind. Tart is its close cousin — sharper and drier (cranberry, green apple).",
+      "collection": "English"
+    },
+    {
+      "id": "pull-it-off",
+      "word": "pull it off",
+      "pronunciation": "/pʊl ɪt ɔːf/",
+      "partOfSpeech": "pattern",
+      "definition": "to succeed at something difficult or unlikely — you attempted something hard, and it worked. About the result, not the effort.",
+      "translation": "成功辦到（困難的事）；搞定",
+      "example": "\"The event was planned in three days, but she pulled it off.\"",
+      "synonyms": [],
+      "added": "2026-11-24",
+      "source": {
+        "label": "main chat vocabulary question, 2026-11-24.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Structure: pull + thing/event + off — \"pull it off,\" \"pulled the deal off.\" Literal meaning also exists (pull a sticker off) but the idiom is the success one. Came from Iggy's example sentence in the endeavor explanation, Nov 24, 2026; deck checked first — not already in the deck.",
+      "collection": "English"
+    },
+    {
+      "id": "tremendous",
+      "word": "tremendous",
+      "pronunciation": "/trɪˈmen.dəs/",
+      "partOfSpeech": "adjective",
+      "definition": "(1) extremely large, powerful, or intense; (2) in everyday speech, excellent or great — a strong positive word for amount, effort, impact, or success.",
+      "translation": "巨大的；非常大的；極好的",
+      "example": "\"The team put in a tremendous amount of work to hit the deadline.\"",
+      "synonyms": [],
+      "added": "2026-11-25",
+      "source": {
+        "label": "Chat with Iggy — EngFlashcard side chat, vocabulary question, 2026-11-25.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Much stronger than \"big\" or \"great\" — it adds force: a tremendous amount / effort / success / difference. A common spoken pattern: \"That's tremendous!\" (= that's wonderful news). Not for ordinary size (\"a tremendous sandwich\" sounds joking, not neutral).",
+      "collection": "English"
+    },
+    {
+      "id": "come-out-ahead",
+      "word": "come out ahead",
+      "pronunciation": "/kʌm aʊt əˈhed/",
+      "partOfSpeech": "phrase",
+      "definition": "to end up in a better position after everything is counted — you gain more than you lose. With money: after all costs and savings are added up, you're better off than with the other choice.",
+      "translation": "最終佔上風；算下來還是比較划算",
+      "example": "\"Even without the discount code, I'd still come out ahead by waiting for my FSA.\"",
+      "synonyms": [],
+      "added": "2026-11-26",
+      "source": {
+        "label": "Chat with Iggy — Shopping & Price Watch side chat (ZIIP/FSA decision), then sent here to learn, 2026-11-26. Deck checked first (live deck, 340 cards) — not already in the deck.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Picture a race — the one in front at the end is \"ahead.\" Common with money and decisions: \"come out ahead by waiting / by buying used.\" Close cousin: \"come out on top\" — same idea, slightly more like winning.",
+      "collection": "English"
+    },
+    {
+      "id": "potency",
+      "word": "potency",
+      "pronunciation": "/ˈpoʊ.tən.si/",
+      "partOfSpeech": "noun",
+      "definition": "how strong or powerful something is — for medicine and supplements, how much active ingredient is packed into each dose and how strong the effect is. High potency = a strong dose in a small pill.",
+      "translation": "效力；強度（藥效）",
+      "example": "\"Alive! calls itself 'Ultra Potency' because its vitamin doses run well above 100% of the daily value.\"",
+      "synonyms": [],
+      "added": "2026-11-26",
+      "source": {
+        "label": "main chat supplement discussion, 2026-11-26. Deck checked first (live deck, 340 cards) — not already in the deck.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Used for drugs, supplements, alcohol, even ideas (\"the potency of an argument\"). The adjective is \"potent\" — a potent drug, a potent smell. In supplement names (Ultra Potency, High Potency) it's partly a real dosing claim and partly marketing.",
+      "collection": "English"
+    },
+    {
+      "id": "supersede",
+      "word": "supersede",
+      "pronunciation": "/ˌsuː.pɚˈsiːd/",
+      "partOfSpeech": "verb",
+      "definition": "to replace something older or less authoritative — the new version takes over and the old one stops applying. Common for documents, plans, rules, and versions.",
+      "translation": "取代（舊的失效）",
+      "example": "\"This version supersedes the one I sent yesterday — please use the new one.\"",
+      "synonyms": [],
+      "added": "2026-11-27",
+      "source": {
+        "label": "Chat with Iggy — EngFlashcard side chat, vocabulary question, 2026-11-27. Deck checked first (live deck, 340 cards) — not already in the deck.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Spelling trap: supersede is the only common English word ending in -sede. Its look-alikes split two other ways: -cede (precede, recede) and -ceed (proceed, exceed, succeed). Iggy uses it constantly in work notes: \"this update supersedes the earlier entry.\"",
+      "collection": "English"
+    },
+    {
+      "id": "speculation",
+      "word": "speculation",
+      "pronunciation": "/ˌspek.jəˈleɪ.ʃən/",
+      "partOfSpeech": "noun",
+      "definition": "(1) guessing or theorizing about something without firm evidence; (2) in finance, buying something risky — stocks, property, crypto — hoping its price will rise so you can sell for a profit.",
+      "translation": "揣測、猜測；投機（金融）",
+      "example": "\"There's a lot of speculation about why he resigned, but nobody knows yet.\"",
+      "synonyms": [],
+      "added": "2026-11-27",
+      "source": {
+        "label": "Chat with Iggy — EngFlashcard side chat, vocabulary question, 2026-11-27. Deck checked first (live deck, 340 cards) — not already in the deck.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "The verb is \"speculate.\" Meaning 1 is the everyday one (\"That's pure speculation\" = that's just a guess). Meaning 2 differs from investing: investing is longer-term and research-based; speculation is a short-term, high-risk bet on price moves — closer to gambling.",
+      "collection": "English"
+    },
+    {
+      "id": "obsession",
+      "word": "obsession",
+      "pronunciation": "/əbˈseʃ.ən/",
+      "partOfSpeech": "noun",
+      "definition": "a thought, person, or goal you cannot stop holding onto — it keeps occupying your mind even when you want to let it go. The main English rendering of 執念.",
+      "translation": "執念；著迷；放不下的念頭",
+      "example": "\"Letting go of that old dream took years — it had become an obsession.\"",
+      "synonyms": [],
+      "added": "2026-11-27",
+      "source": {
+        "label": "Chat with Iggy — EngFlashcard side chat, translation question （執念英文怎麼說）, 2026-11-27. Deck checked first (live deck, 340 cards — obsession / fixation / attachment all absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Pick by nuance: \"obsession\" = strongest, slightly negative (放不下、近乎病態）; \"fixation\" = stuck on one single thing; \"attachment\" = the neutral, Buddhist-flavoured word （執著） — \"Let go of your attachments.\" For a person you can't move on from, everyday speech uses \"hung up on someone.\" If the 執念 is a positive drive, soften it: \"a deep, unwavering commitment.\"",
+      "collection": "English"
+    },
+    {
+      "id": "open-a-credit-card-open-an-account",
+      "word": "open a credit card / open an account",
+      "pronunciation": "",
+      "partOfSpeech": "pattern",
+      "definition": "For a card or bank account, verb is \"open\": open a credit card, open a bank account. Do not say \"open the card\".",
+      "translation": "開一張信用卡；開戶",
+      "example": "\"I opened a Citi Strata Elite card last December.\"",
+      "synonyms": [],
+      "added": "2026-12-03",
+      "source": {
+        "label": "Voice call with Iggy — main chat, 2026-12-03.",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Same pattern for accounts — \"open a checking account\", \"open a brokerage account\". \"Close a card\" / \"close an account\" is the matching opposite.",
+      "collection": "English"
+    },
+    {
+      "id": "anticlimactic",
+      "word": "anticlimactic",
+      "pronunciation": "/ˌæn.ti.klaɪˈmæk.tɪk/",
+      "partOfSpeech": "adjective",
+      "definition": "disappointing after a big build-up — the ending falls flat compared with the expectation. From \"anticlimax\": a letdown after rising excitement.",
+      "translation": "虎頭蛇尾的；令人失望的（鋪陳很久卻草草結束）",
+      "example": "\"After days of waiting, the Sahil email turned out to be anticlimactic — there was no reply at all.\" (Irena's own one-word review of the saga, main chat, 2026-12-04: \"Anticlimactic.\")",
+      "synonyms": [],
+      "added": "2026-12-04",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-04 (she used the word herself about the Sahil email thread, then asked its meaning). Deck checked first (live deck, 345 cards — \"anticlimactic\" and \"climax\" both ab",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "The noun is \"anticlimax.\" Opposite of a climax. Common for endings, reveals, and long-awaited results: \"The finale was anticlimactic.\"",
+      "collection": "English"
+    },
+    {
+      "id": "mercantile",
+      "word": "mercantile",
+      "pronunciation": "/ˈmɝː.kən.taɪl/",
+      "partOfSpeech": "adjective",
+      "definition": "relating to trade and commerce — buying and selling goods. Almost always seen in business names (a \"mercantile\" is an old-fashioned word for a general store).",
+      "translation": "商業的；貿易的",
+      "example": "\"She went to the Sunset Holiday Mercantile to look for stationery suppliers.\" (The market she attended in San Francisco, 2026-12-05.)",
+      "synonyms": [],
+      "added": "2026-12-05",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-05 (she asked what \"Mercantile\" means in the market name). Deck checked first (live deck, 345 cards — \"mercantile\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "An old-fashioned, formal word — people rarely say it in conversation; it survives in shop and market names (Sunset Holiday Mercantile) to give a vintage, general-store feel. Related words: \"merchant\" (a person who sells goods), \"merchandise\" (the goods themselves).",
+      "collection": "English"
+    },
+    {
+      "id": "abstruse",
+      "word": "abstruse",
+      "pronunciation": "/æbˈstruːs/",
+      "partOfSpeech": "adjective",
+      "definition": "hard to understand — an explanation or idea that is obscure and difficult to follow.",
+      "translation": "晦澀難懂的；深奧的",
+      "example": "I don't know what he was talking about. It was so abstruse in the meeting.",
+      "synonyms": [],
+      "added": "2026-12-03",
+      "source": {
+        "label": "Chat quiz (voice call, main chat, 2026-12-03) — graded Hard. NOTE: the word was tested in the quiz but is NOT in the live deck (checked Dec 5, 2026, 345 cards) — no write-back was possible, so it is q",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "It describes the explanation or talk, not the person. Formal and literary — in everyday speech people say \"confusing\" or \"hard to follow.\" Close cousin: \"obtuse\" (a person being deliberately slow to understand) — do not mix them up; her first try was \"obtruse,\" which is not a word.",
+      "collection": "English"
+    },
+    {
+      "id": "wane",
+      "word": "wane",
+      "pronunciation": "/weɪn/",
+      "partOfSpeech": "verb",
+      "definition": "to gradually get smaller or weaker — to fade away slowly.",
+      "translation": "逐漸減弱；衰退",
+      "example": "\"Her energy wanes by Sunday night after a long week.\"",
+      "synonyms": [],
+      "added": "2026-12-05",
+      "source": {
+        "label": "Chat quiz (voice call, main chat, 2026-12-05) — graded Again (\"I don't remember this word\"). NOTE: the word was tested in the quiz but is NOT in the live deck (checked Dec 5, 2026, 345 cards) — no wri",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Common partners: enthusiasm wanes, interest wanes, the moon wanes. Opposite: wax (the moon waxes = grows). Homophone trap: \"wane\" sounds like \"when\" — the spelling is W-A-N-E.",
+      "collection": "English"
+    },
+    {
+      "id": "snark",
+      "word": "snark",
+      "pronunciation": "/snɑːrk/",
+      "partOfSpeech": "noun",
+      "definition": "sarcastic, mocking humor — sharp, slightly rude comments that tease or criticize in a funny way. \"Snark\" is the attitude or the remark itself; a person or comment that has it is \"snarky.\"",
+      "translation": "諷刺挖苦（的語氣）；尖酸刻薄但帶幽默感",
+      "example": "\"Tiffany's stickers use snark — the words are sarcastic even though the pictures look cute.\" (From Iggy's style classification of Tiffany Trieu, main chat, 2026-12-05: \"Tiffany puts the snark inside the pictures.\")",
+      "synonyms": [],
+      "added": "2026-12-05",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-05 (she asked \"snark meaning?\" right after Iggy used the word). Deck checked first (live deck, 350 cards — \"snark\"/\"snarky\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Informal and everywhere online — reviews, comments, social media. \"Don't be snarky\" = don't be sarcastic with me. Usually playful rather than truly mean; stronger attitude than plain \"sarcastic.\"",
+      "collection": "English"
+    },
+    {
+      "id": "garble",
+      "word": "garble",
+      "pronunciation": "/ˈɡɑːr.bəl/",
+      "partOfSpeech": "verb",
+      "definition": "to mix up or distort words or a message so it becomes hard to understand — like a bad phone connection, or speech-to-text hearing the wrong word.",
+      "translation": "使（訊息、話語）含混不清；弄亂",
+      "example": "\"The voice input garbled 'jaggery' into 'caggery'.\" (Main chat, 2026-12-06 — her voice message about jaggery chai was transcribed as \"caggery chai,\" and she asked what \"garble\" means.)",
+      "synonyms": [],
+      "added": "2026-12-06",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-06 (she asked \"What does garble mean?\" after Iggy said her words sounded garbled). Deck checked first (live deck, 350 cards — \"garble\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Most often passive or about machines/connections: \"The recording was garbled,\" \"The transcription garbled her words.\" A person can garble a story too — retell it in a confused, mixed-up way.",
+      "collection": "English"
+    },
+    {
+      "id": "wholesale",
+      "word": "wholesale",
+      "pronunciation": "/ˈhoʊl.seɪl/",
+      "partOfSpeech": "noun / adjective / adverb",
+      "definition": "Selling in bulk to shops/businesses, not to end customers; opposite of retail. Wholesale price = bulk price.",
+      "translation": "批發；批發的",
+      "example": "\"Better doesn't publish wholesale terms anywhere.\" (Main chat, 2026-12-06 — she asked \"Wholesale 中文是什麼\" while reviewing supplier rows, where the Terms column keeps coming back \"no wholesale terms published.\")",
+      "synonyms": [],
+      "added": "2026-12-06",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-06 (she asked for the Chinese meaning). Deck checked first (live deck, 350 cards — \"wholesale\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Selling in bulk to shops/businesses, not to end customers — the opposite of retail (零售). \"Wholesale price\" = 批發價. Also a figurative adverb meaning completely/on a large scale: \"The list was culled wholesale\" — not this sense in her supplier work.",
+      "collection": "English"
+    },
+    {
+      "id": "perspicacious",
+      "word": "perspicacious",
+      "pronunciation": "/ˌpɝː.spəˈkeɪ.ʃəs/",
+      "partOfSpeech": "adjective",
+      "definition": "having a keen, sharp understanding — noticing things other people miss.",
+      "translation": "敏銳的；有洞察力的",
+      "example": "He is perspicacious.",
+      "synonyms": [],
+      "added": "2026-12-08",
+      "source": {
+        "label": "Chat quiz (voice call, main chat, 2026-12-08) — graded Again (\"I don't remember this word\" / \"I don't remember the meaning\"). Meaning taught only after she said she doesn't remember, per her new quiz",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Formal and literary — in everyday speech people say \"sharp,\" \"perceptive,\" or \"insightful.\" Spelling trap: P-E-R-S-P-I-C-A-C-I-O-U-S — the middle is -spic-, not -spec-.",
+      "collection": "English"
+    },
+    {
+      "id": "endorse",
+      "word": "endorse",
+      "pronunciation": "/ɪnˈdɔːrs/",
+      "partOfSpeech": "verb",
+      "definition": "to officially approve or support something; in travel, for one airline to sign a ticket over to another airline so that airline can accept it.",
+      "translation": "背書；認可；(機票) 轉簽給另一家航空公司",
+      "example": "\"If United can't book Virgin flights, please endorse my ticket to Virgin.\" (Main chat, 2026-12-12 — Brisbane airport, missed VA 932 connection; she asked \"What does endorse mean\" after Iggy put it in a draft to the United agent.)",
+      "synonyms": [],
+      "added": "2026-12-12",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-12 (she said \"Add them\"). Deck checked first (live deck, 350 cards — \"endorse\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Everyday sense: endorse a candidate/product = publicly support it. Airline sense is the formal one she met today.",
+      "collection": "English"
+    },
+    {
+      "id": "conspire",
+      "word": "conspire",
+      "pronunciation": "/kənˈspaɪər/",
+      "partOfSpeech": "verb",
+      "definition": "to secretly plan with other people to do something, usually harmful or illegal; figuratively, events seeming to work together against you.",
+      "translation": "密謀；串通",
+      "example": "\"They conspired to steal the money.\" / \"Everything conspired against me today.\"",
+      "synonyms": [],
+      "added": "2026-12-12",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-12 (she asked the meaning at Brisbane airport, then said \"Add them\"). Deck checked first (live deck, 350 cards — \"conspire\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Conspire to do something; conspire against someone. The figurative use is common for a run of bad luck.",
+      "collection": "English"
+    },
+    {
+      "id": "ecstatic",
+      "word": "ecstatic",
+      "pronunciation": "/ɪkˈstætɪk/",
+      "partOfSpeech": "adjective",
+      "definition": "extremely happy, overjoyed — much stronger than just \"happy.\"",
+      "translation": "狂喜的；欣喜若狂的",
+      "example": "\"She was ecstatic when she finally arrived at the hotel.\"",
+      "synonyms": [],
+      "added": "2026-12-12",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-12 (saw it in a book in Sydney, asked the meaning, said \"Yup\" to queueing). Deck checked first (live deck, 350 cards — \"ecstatic\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Ecstatic about/at something; ecstatic to do something.",
+      "collection": "English"
+    },
+    {
+      "id": "encore",
+      "word": "encore",
+      "pronunciation": "/ˈɒŋkɔːr/",
+      "partOfSpeech": "noun/verb",
+      "definition": "an extra performance at the end of a concert or show when the audience applauds and asks for more.",
+      "translation": "安可；加演（曲目）",
+      "example": "\"The crowd shouted for an encore, so the singer came back and sang one more song.\"",
+      "synonyms": [],
+      "added": "2026-12-12",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-12 (saw it in a book in Sydney, asked the meaning, said \"Yup\" to queueing). Deck checked first (live deck, 350 cards — \"encore\" absent).",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Also a verb — \"The band encored with their biggest hit.\"",
+      "collection": "English"
     }
   ]
 }
