@@ -11957,6 +11957,131 @@
       },
       "usage": "Also a verb — \"The band encored with their biggest hit.\"",
       "collection": "English"
+    },
+    {
+      "id": "manifesto",
+      "word": "manifesto",
+      "pronunciation": "/ˌmæn.ɪˈfes.toʊ/",
+      "partOfSpeech": "noun",
+      "definition": "a public statement of beliefs, aims, and intentions — what a person, party, artist, or movement stands for and plans to do.",
+      "translation": "宣言；綱領",
+      "example": "She wrote a manifesto for her shop: cute things for people who can't draw.",
+      "synonyms": [],
+      "added": "2026-12-29",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Political/art register — a party manifesto, an artist's manifesto. Stronger and more public than a mission statement; it declares principles, not just goals.",
+      "collection": "English"
+    },
+    {
+      "id": "precinct",
+      "word": "precinct",
+      "pronunciation": "/ˈpriː.sɪŋkt/",
+      "partOfSpeech": "noun",
+      "definition": "a district or area with defined boundaries — especially an area under one police station (US), a voting district (US), or a pedestrian shopping area closed to cars (UK/NZ/AU: pedestrian precinct).",
+      "translation": "區；管轄區；警察分局轄區；行人專用區",
+      "example": "The shops are in a pedestrian precinct, so no cars are allowed.",
+      "synonyms": [],
+      "added": "2026-12-29",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Register varies by place — in the US you will hear police precinct / voting precinct most; in NZ/AU/UK, pedestrian precinct is common for a car-free shopping street/area.",
+      "collection": "English"
+    },
+    {
+      "id": "culler",
+      "word": "culler",
+      "pronunciation": "/ˈkʌl.ɚ/",
+      "partOfSpeech": "noun",
+      "definition": "a person who selects things or animals and removes the unwanted, weak, or lower-quality ones — from the verb cull (to pick out / remove).",
+      "translation": "挑選者；淘汰者；剔除者",
+      "example": "The culler removed the damaged apples before the rest were packed.",
+      "synonyms": [],
+      "added": "2026-12-29",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Less common than the verb cull — you will hear \"cull the herd / cull the list\" more often. Culler is the person (or machine) doing that selecting/removing, e.g. in farming, fruit packing, or wildlife management.",
+      "collection": "English"
+    },
+    {
+      "id": "fringe",
+      "word": "fringe",
+      "pronunciation": "/frɪndʒ/",
+      "partOfSpeech": "noun",
+      "definition": "a border of loose hanging threads or strips along the edge of cloth, a blanket, or clothing; also the outer edge of something.",
+      "translation": "流蘇邊；邊緣",
+      "example": "The blanket has a fringe along the edge.",
+      "synonyms": [],
+      "added": "2026-12-29",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Everyday textile word — a fringed blanket/scarf. Figurative too: on the fringe = at the edge, outside the main group; fringe benefits = extra perks beyond pay.",
+      "collection": "English"
+    },
+    {
+      "id": "tassel",
+      "word": "tassel",
+      "pronunciation": "/ˈtæs.əl/",
+      "partOfSpeech": "noun",
+      "definition": "a bunch of threads tied together at one end, hanging as a decoration — on a blanket, cushion, curtain, or graduation cap.",
+      "translation": "流蘇；穗子",
+      "example": "Each corner of the cushion has a tassel.",
+      "synonyms": [],
+      "added": "2026-12-29",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-29",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "A tassel is one bunch; a fringe is the whole row of them along an edge. Everyday home-textile word.",
+      "collection": "English"
     }
   ]
 }
