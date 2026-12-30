@@ -12082,6 +12082,306 @@
       },
       "usage": "A tassel is one bunch; a fringe is the whole row of them along an edge. Everyday home-textile word.",
       "collection": "English"
+    },
+    {
+      "id": "langoustine",
+      "word": "langoustine",
+      "pronunciation": "/ˌlɑːŋ.ɡʊˈstiːn/",
+      "partOfSpeech": "noun",
+      "definition": "a small lobster-like shellfish with sweet, delicate meat, served like mini lobster tails.",
+      "translation": "小龍蝦；挪威海螯蝦",
+      "example": "The menu had poached langoustines on crushed peas and sourdough.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Menu word, especially in fine dining. Not the same as a prawn/shrimp, and smaller and sweeter than a lobster.",
+      "collection": "English"
+    },
+    {
+      "id": "bavarois",
+      "word": "bavarois",
+      "pronunciation": "/ˌbæv.əˈrwɑː/",
+      "partOfSpeech": "noun",
+      "definition": "a light chilled custard mousse set with gelatin, airier than panna cotta.",
+      "translation": "巴伐利亞奶油凍",
+      "example": "For dessert she had camomile bavarois with roasted apricots.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "French dessert/menu word. Also called Bavarian cream in English.",
+      "collection": "English"
+    },
+    {
+      "id": "ristretto",
+      "word": "ristretto",
+      "pronunciation": "/rɪˈstret.oʊ/",
+      "partOfSpeech": "noun",
+      "definition": "a short espresso shot — the same coffee made with about half the water, so more concentrated and sweeter, less bitter.",
+      "translation": "短萃濃縮咖啡；濃縮短咖啡",
+      "example": "A ristretto is a short, concentrated espresso, not a long black.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Italian café word, literally 'restricted'. Contrast: short black = single espresso (NZ/AU); long black = espresso with hot water; flat white = espresso with steamed milk and thin foam.",
+      "collection": "English"
+    },
+    {
+      "id": "rekindle",
+      "word": "rekindle",
+      "pronunciation": "/ˌriːˈkɪn.dəl/",
+      "partOfSpeech": "verb",
+      "definition": "to light a fire again; figuratively, to revive a feeling, relationship, or interest that had faded.",
+      "translation": "重新點燃；重燃（感情／興趣）",
+      "example": "The trip rekindled her love of drawing.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Common figurative use: rekindle a romance / friendship / interest / hope. Formal-neutral, slightly literary.",
+      "collection": "English"
+    },
+    {
+      "id": "ammunition",
+      "word": "ammunition",
+      "pronunciation": "/ˌæm.jəˈnɪʃ.ən/",
+      "partOfSpeech": "noun",
+      "definition": "bullets and shells fired from weapons; figuratively, facts or arguments you can use against someone in a dispute.",
+      "translation": "彈藥；可攻擊對方的材料／把柄",
+      "example": "That email gave her ammunition in the argument.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Uncountable. Figurative use is very common: give someone ammunition, political ammunition.",
+      "collection": "English"
+    },
+    {
+      "id": "slung",
+      "word": "slung",
+      "pronunciation": "/slʌŋ/",
+      "partOfSpeech": "verb",
+      "definition": "past tense of sling — threw or hung something loosely, e.g. slung a bag over her shoulder.",
+      "translation": "甩；掛；隨意拋（sling 的過去式）",
+      "example": "He slung his jacket over the chair.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Irregular: sling–slung–slung. Common phrase: slung over one's shoulder.",
+      "collection": "English"
+    },
+    {
+      "id": "a-vacuum-of-consequences",
+      "word": "a vacuum of consequences",
+      "pronunciation": "/ə ˈvæk.juːm əv ˈkɑːn.sə.kwən.sɪz/",
+      "partOfSpeech": "phrase",
+      "definition": "a situation where nobody faces any punishment or result for their actions, so bad behavior goes unchecked.",
+      "translation": "毫無後果的真空狀態；做壞事也不用付出代價的環境",
+      "example": "Online anonymity can create a vacuum of consequences.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Vacuum here is figurative — an empty space where something should be. Journalistic / essay register. Related: act with impunity.",
+      "collection": "English"
+    },
+    {
+      "id": "jerk",
+      "word": "jerk",
+      "pronunciation": "/dʒɜːrk/",
+      "partOfSpeech": "noun/verb",
+      "definition": "(noun, informal) an annoying, rude, or selfish person; (verb) to move or pull suddenly and sharply.",
+      "translation": "混蛋；討厭鬼（口語）；猛地一拉／一抖",
+      "example": "Don't be a jerk — apologize.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Noun sense is informal and mildly rude — fine with friends, not at work. Verb sense is neutral: The bus jerked to a stop.",
+      "collection": "English"
+    },
+    {
+      "id": "muzzle",
+      "word": "muzzle",
+      "pronunciation": "/ˈmʌz.əl/",
+      "partOfSpeech": "noun/verb",
+      "definition": "(noun) an animal's nose and mouth area, or a device put over a dog's mouth to stop biting; the open end of a gun barrel. (verb) to silence or restrain someone.",
+      "translation": "動物的口鼻部；口套；槍口；使噤聲",
+      "example": "The dog wore a muzzle at the vet.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Figurative verb: muzzle the press / critics. Noun for dog device is everyday.",
+      "collection": "English"
+    },
+    {
+      "id": "lounging",
+      "word": "lounging",
+      "pronunciation": "/ˈlaʊn.dʒɪŋ/",
+      "partOfSpeech": "verb",
+      "definition": "relaxing in a lazy, comfortable way, sitting or lying around doing very little.",
+      "translation": "懶洋洋地躺著／坐著放鬆；閒晃",
+      "example": "We spent Sunday lounging on the couch with the cat.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Lounge (verb) = relax lazily; lounge (noun) = a waiting/sitting room, airport lounge. Lounging around/about = hanging around idly.",
+      "collection": "English"
+    },
+    {
+      "id": "vindictive",
+      "word": "vindictive",
+      "pronunciation": "/vɪnˈdɪk.tɪv/",
+      "partOfSpeech": "adjective",
+      "definition": "wanting revenge; spiteful and unforgiving, eager to punish someone who wronged you.",
+      "translation": "報復心強的；懷恨在心的",
+      "example": "She isn't vindictive — she just wants an apology.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Strong negative word for people or actions. Near-synonyms: spiteful, vengeful.",
+      "collection": "English"
+    },
+    {
+      "id": "favela",
+      "word": "favela",
+      "pronunciation": "/fəˈvel.ə/",
+      "partOfSpeech": "noun",
+      "definition": "a densely built poor neighborhood or shantytown in Brazil, often on a hillside, with houses built informally.",
+      "translation": "（巴西）貧民窟",
+      "example": "The film is set in a favela in Rio de Janeiro.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-29/30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Portuguese loanword, specific to Brazil — not a general word for slum everywhere. Plural: favelas.",
+      "collection": "English"
     }
   ]
 }
