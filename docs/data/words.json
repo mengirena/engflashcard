@@ -12382,6 +12382,181 @@
       },
       "usage": "Portuguese loanword, specific to Brazil — not a general word for slum everywhere. Plural: favelas.",
       "collection": "English"
+    },
+    {
+      "id": "bluntly",
+      "word": "bluntly",
+      "pronunciation": "/ˈblʌnt.li/",
+      "partOfSpeech": "adverb",
+      "definition": "in a direct, honest way without softening your words, sometimes sounding rude.",
+      "translation": "直截了當地；坦率而不留情面地",
+      "example": "Bluntly, the plan won't work.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "From blunt (not sharp; direct). \"To put it bluntly\" is a common opener before a hard truth. Neutral-direct, can sound harsh.",
+      "collection": "English"
+    },
+    {
+      "id": "elude",
+      "word": "elude",
+      "pronunciation": "/ɪˈluːd/",
+      "partOfSpeech": "verb",
+      "definition": "to escape or avoid someone or something cleverly; also, for an idea or word, to fail to come to mind.",
+      "translation": "躲避；逃避；想不起來（字／答案）",
+      "example": "The word eluded her.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Slightly formal. Collocations: elude capture/detection, sleep eludes me, the name eludes me. Adjective: elusive.",
+      "collection": "English"
+    },
+    {
+      "id": "put-something-into-perspective",
+      "word": "put something into perspective",
+      "pronunciation": "/pʊt ˈsʌm.θɪŋ ˈɪn.tuː pərˈspek.tɪv/",
+      "partOfSpeech": "phrase",
+      "definition": "to compare something with a bigger picture so its real importance becomes clear and it feels less overwhelming.",
+      "translation": "把事情放在整體脈絡中看；看清事情的輕重",
+      "example": "Losing one client put her worries into perspective.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Standard idiom is \"put into perspective\" (not \"put into proportion\"). Related: keep things in proportion, blow out of proportion.",
+      "collection": "English"
+    },
+    {
+      "id": "outrun",
+      "word": "outrun",
+      "pronunciation": "/ˌaʊtˈrʌn/",
+      "partOfSpeech": "verb",
+      "definition": "to run faster than someone and leave them behind; figuratively, to exceed or grow faster than something.",
+      "translation": "跑得比…快；超過；勝過",
+      "example": "You can't outrun your problems.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Irregular: outrun–outran–outrun. Common figurative: outrun inflation, outrun the competition.",
+      "collection": "English"
+    },
+    {
+      "id": "dopamine-slot-machine",
+      "word": "dopamine slot machine",
+      "pronunciation": "/ˈdoʊ.pə.miːn slɑːt məˈʃiːn/",
+      "partOfSpeech": "phrase",
+      "definition": "a metaphor for apps or feeds designed like gambling machines, giving unpredictable rewards that keep you checking compulsively for a dopamine hit.",
+      "translation": "多巴胺老虎機（比喻讓人上癮、一直滑的 App／動態牆）",
+      "example": "Social media is a dopamine slot machine in your pocket.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Tech-criticism / essay register. Dopamine = brain chemical linked to reward and anticipation. Slot machine = 老虎機／吃角子老虎機.",
+      "collection": "English"
+    },
+    {
+      "id": "hypervigilance",
+      "word": "hypervigilance",
+      "pronunciation": "/ˌhaɪ.pərˈvɪdʒ.ə.ləns/",
+      "partOfSpeech": "noun",
+      "definition": "a state of being constantly alert for danger or threat, unable to relax, often linked to anxiety or trauma.",
+      "translation": "過度警覺；高度戒備狀態",
+      "example": "After the accident, hypervigilance made every loud noise feel like a threat.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "One word, no space. Psychology/health register. Hyper- = excessive; vigilance = watchfulness. Adjective: hypervigilant.",
+      "collection": "English"
+    },
+    {
+      "id": "brick-and-mortar",
+      "word": "brick-and-mortar",
+      "pronunciation": "/ˌbrɪk ən ˈmɔːr.tər/",
+      "partOfSpeech": "adjective",
+      "definition": "having a physical store or building customers can visit, rather than operating only online.",
+      "translation": "實體店的；有實體店面的",
+      "example": "They have a brick-and-mortar store in Pasadena, not just a website.",
+      "synonyms": [],
+      "added": "2026-12-30",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2026-12-30",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Usually before a noun: a brick-and-mortar shop/store/business. Contrast online-only. Brick = 磚， mortar = 灰漿／水泥砂漿.",
+      "collection": "English"
     }
   ]
 }
