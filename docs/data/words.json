@@ -12557,6 +12557,56 @@
       },
       "usage": "Usually before a noun: a brick-and-mortar shop/store/business. Contrast online-only. Brick = 磚， mortar = 灰漿／水泥砂漿.",
       "collection": "English"
+    },
+    {
+      "id": "screeching",
+      "word": "screeching",
+      "pronunciation": "/ˈskriː.tʃɪŋ/",
+      "partOfSpeech": "verb / adjective",
+      "definition": "making a loud, high, piercing cry or noise; as an adjective, shrill and harsh-sounding.",
+      "translation": "尖叫；發出刺耳的叫聲；刺耳的",
+      "example": "The cat was screeching outside the window.",
+      "synonyms": [],
+      "added": "2027-01-01",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2026-12-30",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2027-01-01",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Standard spelling is screeching (from screech), not squeeching. Contrast squeaking （吱吱叫；小聲尖細的聲音， e.g. a mouse, shoes, a door) — quieter/smaller; screeching is loud, harsh, alarming (brakes, birds, a person screaming). Verb: screech–screeched–screeched. Also: \"She heard the screeching of brakes.\"",
+      "collection": "English"
+    },
+    {
+      "id": "visceral",
+      "word": "visceral",
+      "pronunciation": "/ˈvɪs.ər.əl/",
+      "partOfSpeech": "adjective",
+      "definition": "felt deeply and instinctively, from the gut rather than from logic; also relating to the internal organs.",
+      "translation": "發自內心的；本能的；直覺強烈的；內臟的",
+      "example": "She had a visceral reaction to the news.",
+      "synonyms": [],
+      "added": "2027-01-01",
+      "source": {
+        "label": "Chat with Iggy — main chat, 2027-01-01",
+        "url": "",
+        "via": "manual"
+      },
+      "srs": {
+        "due": "2027-01-01",
+        "interval": 0,
+        "ease": 2.5,
+        "reps": 0,
+        "retired": false
+      },
+      "usage": "Stronger and more physical than emotional — a gut feeling in the body. Common collocations: visceral reaction, visceral fear, visceral dislike. Deck also has \"visceral fat\" （內臟脂肪）; this card is the general adjective. Also: \"It was a visceral fear he couldn't explain.\"",
+      "collection": "English"
     }
   ]
 }
